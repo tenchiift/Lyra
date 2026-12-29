@@ -5,7 +5,7 @@
 @class SBRootIconListView;
 @class SBRootFolderView;
 
-// Lightweight home screen decorations (NO blur — buttery 60fps on iPhone 5s A7):
+// Lightweight home screen decorations (NO blur — tuned for iPhone 5s A7):
 //  - Per-page solid translucent grid card (inside SBRootIconListView)
 //  - Persistent sticky welcome label (inside SBRootFolderView, stays fixed when swiping pages,
 //    implemented as a UIButton so tapping it directly ALWAYS opens the inline editor!)

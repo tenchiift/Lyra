@@ -274,7 +274,7 @@ static UIImage *LYDrawGlyph(LYGlyphType glyph, CGSize size, UIColor *color) {
     if ((self = [super initWithFrame:frame])) {
         self.alpha = 0.0;
         self.hidden = YES;
-        // Solid translucent fill — NO UIVisualEffectView blur for max FPS on iPhone 5s
+        // Solid translucent fill — NO UIVisualEffectView blur for lightweight rendering on iPhone 5s
         self.backgroundColor = [UIColor colorWithWhite:0.09 alpha:0.92];
         self.layer.cornerRadius = 16.0;
         self.layer.borderWidth = 0.5;

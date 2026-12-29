@@ -24,7 +24,7 @@
 #define LYKeyLabelOffsetY       @"labelOffsetY"
 #define LYDefaultWelcomeText    @"WhatsUp ?"
 
-// Lightweight grid card keys (solid translucent fill — no blur for 60fps on iPhone 5s)
+// Lightweight grid card keys (solid translucent fill — no blur on iPhone 5s)
 #define LYKeyShowGridCard       @"showGridCard"
 #define LYKeyGridCardDark       @"gridCardDark"
 #define LYKeyGridCardAlpha      @"gridCardAlpha"

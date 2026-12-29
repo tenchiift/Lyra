@@ -6,7 +6,7 @@
 
 <p align="center">
   A lightweight, live Home Screen layout editor for iOS 12+.<br/>
-  Built with Theos &amp; Logos — zero blur, smooth 60fps even on iPhone 5s.
+  Built with Theos &amp; Logos — zero blur, lightweight on iPhone 5s.
 </p>
 
 ---
