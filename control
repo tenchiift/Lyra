@@ -1,6 +1,6 @@
 Package: com.tenchii.lyra
 Name: Lyra
-Version: 0.4.2
+Version: 0.4.3
 Architecture: iphoneos-arm
 Description: Home screen layout editor for iOS 12 and up.
 Maintainer: tenchii
