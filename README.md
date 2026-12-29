@@ -9,7 +9,18 @@
   Built with Theos &amp; Logos — zero blur, lightweight on iPhone 5s.
 </p>
 
----
+<p align="center">
+  <code>v0.4.3</code> &nbsp; <code>com.tenchii.lyra</code> &nbsp; <code>iOS 12+</code> &nbsp; <code>arm64</code>
+</p>
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/posters/okay/1.png" alt="Edit your Home Screen without the lag" width="210" /></td>
+    <td align="center"><img src="assets/posters/okay/2.png" alt="Drag the panel anywhere on screen" width="210" /></td>
+    <td align="center"><img src="assets/posters/okay/3.png" alt="Tap the header to edit inline" width="210" /></td>
+    <td align="center"><img src="assets/posters/okay/4.png" alt="Clean layout, zero overhead" width="210" /></td>
+  </tr>
+</table>
 
 ## Features
 
@@ -35,6 +46,12 @@
 - Tested on **iPhone 5s — iOS 12.5.8** (`arm64`, rootful `iphoneos-arm`).
 - Uses `rootless.h` (`ROOT_PATH`) so rootless (`iphoneos-arm64`) builds are ready for iOS 15–16 expansion.
 - Conflicts with `me.lau.atria`, `com.irepo.boxy4`, and `me.kritanta.homepluspro`.
+
+## Dependencies
+
+- `mobilesubstrate (>= 0.9.5000)`
+- `preferenceloader`
+- `firmware (>= 12.0)`
 
 ## Build
 
