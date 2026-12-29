@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <code>v0.4.3</code> &nbsp; <code>com.tenchii.lyra</code> &nbsp; <code>iOS 12+</code> &nbsp; <code>arm64</code>
+  <code>v1.0.0</code> &nbsp; <code>com.tenchii.lyra</code> &nbsp; <code>iOS 12+</code> &nbsp; <code>arm64</code>
 </p>
 
 <table>
