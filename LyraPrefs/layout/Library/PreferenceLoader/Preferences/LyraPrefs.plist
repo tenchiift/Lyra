@@ -1,0 +1,10 @@
+{
+	entry = {
+		bundle = LyraPrefs;
+		cell = PSLinkCell;
+		detail = LYRootListController;
+		isController = 1;
+		icon = icon.png;
+		label = Lyra;
+	};
+}
